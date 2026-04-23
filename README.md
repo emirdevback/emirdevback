@@ -32,7 +32,7 @@
 <div align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=emirdevback&show_icons=true&theme=tokyonight" alt="Emir's Stats" />
   <br/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=emirdevback&layout=compact&theme=tokyonight" alt="Top Langs" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=emirdevback&layout=compact&theme=tokyonight&hide=go" alt="Top Langs" />
 </div>
 
 <br/>
